@@ -1,0 +1,27 @@
+{
+  "slug": "lona-voirin",
+  "name": "Lona VOIRIN",
+  "country": "FR",
+  "gender": null,
+  "portrait": null,
+  "races": [
+    {
+      "race_slug": "wildstrubel-2026",
+      "race_name": "Wildstrubel",
+      "year": 2026,
+      "distance_km": 112.06610274195184,
+      "position": 116,
+      "gender_rank": 9,
+      "finish_time": "17:51:07",
+      "vpi": 717.3,
+      "dmi": 9.65,
+      "er": 81.6,
+      "report": "/media/races/wildstrubel-2026/charts/runners/lona-voirin/report.html"
+    }
+  ],
+  "career_avg": {
+    "vpi": 717.3,
+    "dmi": 9.6,
+    "er": 81.6
+  }
+}

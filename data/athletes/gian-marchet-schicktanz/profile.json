@@ -1,0 +1,27 @@
+{
+  "slug": "gian-marchet-schicktanz",
+  "name": "Gian Marchet SCHICKTANZ",
+  "country": "CH",
+  "gender": null,
+  "portrait": "/media/athletes/gian-marchet-schicktanz/images/portrait.jpg",
+  "races": [
+    {
+      "race_slug": "wildstrubel-2026",
+      "race_name": "Wildstrubel",
+      "year": 2026,
+      "distance_km": 112.06610274195184,
+      "position": 1,
+      "gender_rank": 1,
+      "finish_time": "12:00:00",
+      "vpi": 1096.6,
+      "dmi": 14.11,
+      "er": 85.0,
+      "report": "/media/races/wildstrubel-2026/charts/runners/gian-marchet-schicktanz/report.html"
+    }
+  ],
+  "career_avg": {
+    "vpi": 1096.6,
+    "dmi": 14.1,
+    "er": 85.0
+  }
+}

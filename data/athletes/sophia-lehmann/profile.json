@@ -1,0 +1,27 @@
+{
+  "slug": "sophia-lehmann",
+  "name": "Sophia LEHMANN",
+  "country": "CH",
+  "gender": null,
+  "portrait": null,
+  "races": [
+    {
+      "race_slug": "wildstrubel-2026",
+      "race_name": "Wildstrubel",
+      "year": 2026,
+      "distance_km": 112.06610274195184,
+      "position": 79,
+      "gender_rank": 4,
+      "finish_time": "16:51:13",
+      "vpi": 776.4,
+      "dmi": 9.98,
+      "er": 87.0,
+      "report": "/media/races/wildstrubel-2026/charts/runners/sophia-lehmann/report.html"
+    }
+  ],
+  "career_avg": {
+    "vpi": 776.4,
+    "dmi": 10.0,
+    "er": 87.0
+  }
+}

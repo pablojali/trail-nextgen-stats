@@ -1,0 +1,27 @@
+{
+  "slug": "hector-rodriguez",
+  "name": "Hector RODRIGUEZ",
+  "country": "MX",
+  "gender": null,
+  "portrait": "/media/athletes/hector-rodriguez/images/portrait.jpg",
+  "races": [
+    {
+      "race_slug": "wildstrubel-2026",
+      "race_name": "Wildstrubel",
+      "year": 2026,
+      "distance_km": 112.06610274195184,
+      "position": 8,
+      "gender_rank": 8,
+      "finish_time": "13:31:53",
+      "vpi": 959.0,
+      "dmi": 12.63,
+      "er": 79.0,
+      "report": "/media/races/wildstrubel-2026/charts/runners/hector-rodriguez/report.html"
+    }
+  ],
+  "career_avg": {
+    "vpi": 959.0,
+    "dmi": 12.6,
+    "er": 79.0
+  }
+}

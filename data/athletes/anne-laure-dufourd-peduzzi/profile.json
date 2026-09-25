@@ -1,0 +1,27 @@
+{
+  "slug": "anne-laure-dufourd-peduzzi",
+  "name": "Anne-Laure DUFOURD PEDUZZI",
+  "country": "FR",
+  "gender": null,
+  "portrait": null,
+  "races": [
+    {
+      "race_slug": "wildstrubel-2026",
+      "race_name": "Wildstrubel",
+      "year": 2026,
+      "distance_km": 112.06610274195184,
+      "position": 106,
+      "gender_rank": 7,
+      "finish_time": "17:40:56",
+      "vpi": 736.4,
+      "dmi": 9.54,
+      "er": 75.2,
+      "report": "/media/races/wildstrubel-2026/charts/runners/anne-laure-dufourd-peduzzi/report.html"
+    }
+  ],
+  "career_avg": {
+    "vpi": 736.4,
+    "dmi": 9.5,
+    "er": 75.2
+  }
+}

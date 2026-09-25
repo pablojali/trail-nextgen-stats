@@ -29,11 +29,24 @@
       "dmi": 13.31,
       "er": 79.0,
       "report": "/media/races/utmb-mont-blanc-2025-100k/charts/runners/andreas-reiterer/report.html"
+    },
+    {
+      "race_slug": "wildstrubel-2026",
+      "race_name": "Wildstrubel",
+      "year": 2026,
+      "distance_km": 112.06610274195184,
+      "position": 2,
+      "gender_rank": 2,
+      "finish_time": "12:10:34",
+      "vpi": 1081.6,
+      "dmi": 13.85,
+      "er": 87.7,
+      "report": "/media/races/wildstrubel-2026/charts/runners/andreas-reiterer/report.html"
     }
   ],
   "career_avg": {
-    "vpi": 1049.6,
+    "vpi": 1060.3,
     "dmi": 13.9,
-    "er": 81.8
+    "er": 83.8
   }
 }

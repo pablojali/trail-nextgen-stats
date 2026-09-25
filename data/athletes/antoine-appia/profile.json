@@ -1,0 +1,27 @@
+{
+  "slug": "antoine-appia",
+  "name": "Antoine APPIA",
+  "country": "CH",
+  "gender": null,
+  "portrait": "/media/athletes/antoine-appia/images/portrait.jpg",
+  "races": [
+    {
+      "race_slug": "wildstrubel-2026",
+      "race_name": "Wildstrubel",
+      "year": 2026,
+      "distance_km": 112.06610274195184,
+      "position": 6,
+      "gender_rank": 6,
+      "finish_time": "13:28:27",
+      "vpi": 987.4,
+      "dmi": 12.36,
+      "er": 83.7,
+      "report": "/media/races/wildstrubel-2026/charts/runners/antoine-appia/report.html"
+    }
+  ],
+  "career_avg": {
+    "vpi": 987.4,
+    "dmi": 12.4,
+    "er": 83.7
+  }
+}

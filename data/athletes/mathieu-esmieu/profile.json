@@ -1,0 +1,27 @@
+{
+  "slug": "mathieu-esmieu",
+  "name": "Mathieu ESMIEU",
+  "country": "FR",
+  "gender": null,
+  "portrait": "/media/athletes/mathieu-esmieu/images/portrait.jpg",
+  "races": [
+    {
+      "race_slug": "wildstrubel-2026",
+      "race_name": "Wildstrubel",
+      "year": 2026,
+      "distance_km": 112.06610274195184,
+      "position": 7,
+      "gender_rank": 7,
+      "finish_time": "13:30:34",
+      "vpi": 966.4,
+      "dmi": 12.64,
+      "er": 90.9,
+      "report": "/media/races/wildstrubel-2026/charts/runners/mathieu-esmieu/report.html"
+    }
+  ],
+  "career_avg": {
+    "vpi": 966.4,
+    "dmi": 12.6,
+    "er": 90.9
+  }
+}

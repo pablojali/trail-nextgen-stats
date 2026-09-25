@@ -1,0 +1,27 @@
+{
+  "slug": "magali-vionnet",
+  "name": "Magali VIONNET",
+  "country": "CH",
+  "gender": null,
+  "portrait": "/media/athletes/magali-vionnet/images/portrait.jpg",
+  "races": [
+    {
+      "race_slug": "wildstrubel-2026",
+      "race_name": "Wildstrubel",
+      "year": 2026,
+      "distance_km": 112.06610274195184,
+      "position": 107,
+      "gender_rank": 8,
+      "finish_time": "17:41:14",
+      "vpi": 732.6,
+      "dmi": 9.62,
+      "er": 79.1,
+      "report": "/media/races/wildstrubel-2026/charts/runners/magali-vionnet/report.html"
+    }
+  ],
+  "career_avg": {
+    "vpi": 732.6,
+    "dmi": 9.6,
+    "er": 79.1
+  }
+}

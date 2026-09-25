@@ -1,0 +1,27 @@
+{
+  "slug": "celine-bernasconi",
+  "name": "Céline BERNASCONI",
+  "country": "CH",
+  "gender": null,
+  "portrait": null,
+  "races": [
+    {
+      "race_slug": "wildstrubel-2026",
+      "race_name": "Wildstrubel",
+      "year": 2026,
+      "distance_km": 112.06610274195184,
+      "position": 157,
+      "gender_rank": 10,
+      "finish_time": "18:26:53",
+      "vpi": 728.7,
+      "dmi": 8.95,
+      "er": 86.5,
+      "report": "/media/races/wildstrubel-2026/charts/runners/celine-bernasconi/report.html"
+    }
+  ],
+  "career_avg": {
+    "vpi": 728.7,
+    "dmi": 9.0,
+    "er": 86.5
+  }
+}

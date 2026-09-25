@@ -17,11 +17,24 @@
       "dmi": 7.53,
       "er": 58.3,
       "report": "/media/races/trail-verbier-st-bernard-2026-140k/charts/runners/cyrielle-baroni/report.html"
+    },
+    {
+      "race_slug": "wildstrubel-2026",
+      "race_name": "Wildstrubel",
+      "year": 2026,
+      "distance_km": 112.06610274195184,
+      "position": 97,
+      "gender_rank": 6,
+      "finish_time": "17:25:16",
+      "vpi": 744.8,
+      "dmi": 9.81,
+      "er": 77.3,
+      "report": "/media/races/wildstrubel-2026/charts/runners/cyrielle-baroni/report.html"
     }
   ],
   "career_avg": {
-    "vpi": 615.5,
-    "dmi": 7.5,
-    "er": 58.3
+    "vpi": 680.2,
+    "dmi": 8.7,
+    "er": 67.8
   }
 }

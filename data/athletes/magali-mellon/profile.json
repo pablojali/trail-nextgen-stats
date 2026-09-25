@@ -16,11 +16,24 @@
       "dmi": 10.57,
       "er": 84.5,
       "report": "/media/races/utmb-mont-blanc-2025-174k/charts/runners/magali-mellon/report.html"
+    },
+    {
+      "race_slug": "wildstrubel-2026",
+      "race_name": "Wildstrubel",
+      "year": 2026,
+      "distance_km": 112.06610274195184,
+      "position": 31,
+      "gender_rank": 2,
+      "finish_time": "15:02:15",
+      "vpi": 857.5,
+      "dmi": 11.33,
+      "er": 82.9,
+      "report": "/media/races/wildstrubel-2026/charts/runners/magali-mellon/report.html"
     }
   ],
   "career_avg": {
-    "vpi": 784.2,
-    "dmi": 10.6,
-    "er": 84.5
+    "vpi": 820.8,
+    "dmi": 11.0,
+    "er": 83.7
   }
 }

@@ -17,11 +17,24 @@
       "dmi": 12.45,
       "er": 72.0,
       "report": "/media/races/monterosa-walserwaeg-90k/charts/runners/aasmund-kjllmoen-steien/report.html"
+    },
+    {
+      "race_slug": "wildstrubel-2026",
+      "race_name": "Wildstrubel",
+      "year": 2026,
+      "distance_km": 112.06610274195184,
+      "position": 5,
+      "gender_rank": 5,
+      "finish_time": "13:09:39",
+      "vpi": 985.9,
+      "dmi": 12.95,
+      "er": 83.3,
+      "report": "/media/races/wildstrubel-2026/charts/runners/aasmund-kjllmoen-steien/report.html"
     }
   ],
   "career_avg": {
-    "vpi": 960.4,
-    "dmi": 12.4,
-    "er": 72.0
+    "vpi": 973.2,
+    "dmi": 12.7,
+    "er": 77.6
   }
 }

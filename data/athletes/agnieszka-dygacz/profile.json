@@ -1,0 +1,27 @@
+{
+  "slug": "agnieszka-dygacz",
+  "name": "Agnieszka DYGACZ",
+  "country": "PL",
+  "gender": null,
+  "portrait": "/media/athletes/agnieszka-dygacz/images/portrait.jpg",
+  "races": [
+    {
+      "race_slug": "wildstrubel-2026",
+      "race_name": "Wildstrubel",
+      "year": 2026,
+      "distance_km": 112.06610274195184,
+      "position": 26,
+      "gender_rank": 1,
+      "finish_time": "14:44:43",
+      "vpi": 883.5,
+      "dmi": 11.47,
+      "er": 77.2,
+      "report": "/media/races/wildstrubel-2026/charts/runners/agnieszka-dygacz/report.html"
+    }
+  ],
+  "career_avg": {
+    "vpi": 883.5,
+    "dmi": 11.5,
+    "er": 77.2
+  }
+}

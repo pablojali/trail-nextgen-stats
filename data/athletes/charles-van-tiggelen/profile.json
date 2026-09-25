@@ -1,0 +1,27 @@
+{
+  "slug": "charles-van-tiggelen",
+  "name": "Charles VAN TIGGELEN",
+  "country": "BE",
+  "gender": null,
+  "portrait": null,
+  "races": [
+    {
+      "race_slug": "wildstrubel-2026",
+      "race_name": "Wildstrubel",
+      "year": 2026,
+      "distance_km": 112.06610274195184,
+      "position": 3,
+      "gender_rank": 3,
+      "finish_time": "12:27:50",
+      "vpi": 1068.9,
+      "dmi": 13.33,
+      "er": 90.5,
+      "report": "/media/races/wildstrubel-2026/charts/runners/charles-van-tiggelen/report.html"
+    }
+  ],
+  "career_avg": {
+    "vpi": 1068.9,
+    "dmi": 13.3,
+    "er": 90.5
+  }
+}

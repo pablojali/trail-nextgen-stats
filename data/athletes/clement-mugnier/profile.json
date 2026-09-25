@@ -1,7 +1,7 @@
 {
   "slug": "clement-mugnier",
   "name": "Clément MUGNIER",
-  "country": null,
+  "country": "FR",
   "portrait": "/media/athletes/clement-mugnier/images/portrait.jpg",
   "races": [
     {
@@ -15,11 +15,24 @@
       "dmi": 13.02,
       "er": 77.9,
       "report": "/media/races/lavaredo-ultra-trail-120k/charts/runners/clement-mugnier/report.html"
+    },
+    {
+      "race_slug": "wildstrubel-2026",
+      "race_name": "Wildstrubel",
+      "year": 2026,
+      "distance_km": 112.06610274195184,
+      "position": 4,
+      "gender_rank": 4,
+      "finish_time": "12:58:46",
+      "vpi": 1020.0,
+      "dmi": 12.86,
+      "er": 83.6,
+      "report": "/media/races/wildstrubel-2026/charts/runners/clement-mugnier/report.html"
     }
   ],
   "career_avg": {
-    "vpi": 904.1,
-    "dmi": 13.0,
-    "er": 77.9
+    "vpi": 962.0,
+    "dmi": 12.9,
+    "er": 80.8
   }
 }

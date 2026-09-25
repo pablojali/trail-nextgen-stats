@@ -3,7 +3,7 @@
   "name": "Lucile BESSON",
   "country": "FR",
   "gender": null,
-  "portrait": null,
+  "portrait": "/media/athletes/lucile-besson/images/portrait.jpg",
   "races": [
     {
       "race_slug": "trail-verbier-st-bernard-2026-77k",
@@ -17,11 +17,24 @@
       "dmi": 10.37,
       "er": 80.1,
       "report": "/media/races/trail-verbier-st-bernard-2026-77k/charts/runners/lucile-besson/report.html"
+    },
+    {
+      "race_slug": "wildstrubel-2026",
+      "race_name": "Wildstrubel",
+      "year": 2026,
+      "distance_km": 112.06610274195184,
+      "position": 89,
+      "gender_rank": 5,
+      "finish_time": "17:11:01",
+      "vpi": 757.7,
+      "dmi": 9.82,
+      "er": 76.0,
+      "report": "/media/races/wildstrubel-2026/charts/runners/lucile-besson/report.html"
     }
   ],
   "career_avg": {
-    "vpi": 812.8,
-    "dmi": 10.4,
-    "er": 80.1
+    "vpi": 785.2,
+    "dmi": 10.1,
+    "er": 78.0
   }
 }

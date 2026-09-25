@@ -1,0 +1,27 @@
+{
+  "slug": "nino-janki",
+  "name": "Nino JANKI",
+  "country": "CH",
+  "gender": null,
+  "portrait": "/media/athletes/nino-janki/images/portrait.jpg",
+  "races": [
+    {
+      "race_slug": "wildstrubel-2026",
+      "race_name": "Wildstrubel",
+      "year": 2026,
+      "distance_km": 112.06610274195184,
+      "position": 9,
+      "gender_rank": 9,
+      "finish_time": "13:42:29",
+      "vpi": 953.0,
+      "dmi": 12.29,
+      "er": 80.5,
+      "report": "/media/races/wildstrubel-2026/charts/runners/nino-janki/report.html"
+    }
+  ],
+  "career_avg": {
+    "vpi": 953.0,
+    "dmi": 12.3,
+    "er": 80.5
+  }
+}

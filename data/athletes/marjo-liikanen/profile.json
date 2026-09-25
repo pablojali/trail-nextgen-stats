@@ -1,0 +1,27 @@
+{
+  "slug": "marjo-liikanen",
+  "name": "Marjo LIIKANEN",
+  "country": "FI",
+  "gender": null,
+  "portrait": "/media/athletes/marjo-liikanen/images/portrait.jpg",
+  "races": [
+    {
+      "race_slug": "wildstrubel-2026",
+      "race_name": "Wildstrubel",
+      "year": 2026,
+      "distance_km": 112.06610274195184,
+      "position": 52,
+      "gender_rank": 3,
+      "finish_time": "16:08:31",
+      "vpi": 798.5,
+      "dmi": 10.56,
+      "er": 83.8,
+      "report": "/media/races/wildstrubel-2026/charts/runners/marjo-liikanen/report.html"
+    }
+  ],
+  "career_avg": {
+    "vpi": 798.5,
+    "dmi": 10.6,
+    "er": 83.8
+  }
+}
