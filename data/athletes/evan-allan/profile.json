@@ -1,0 +1,27 @@
+{
+  "slug": "evan-allan",
+  "name": "Evan ALLAN",
+  "country": "GB",
+  "gender": null,
+  "portrait": "/media/athletes/evan-allan/images/portrait.jpg",
+  "races": [
+    {
+      "race_slug": "wildstrubel-2026-70k",
+      "race_name": "Wildstrubel",
+      "year": 2026,
+      "distance_km": 70.56313446107387,
+      "position": 9,
+      "gender_rank": 9,
+      "finish_time": "7:42:14",
+      "vpi": 1089.3,
+      "dmi": 14.89,
+      "er": 82.7,
+      "report": "/media/races/wildstrubel-2026-70k/charts/runners/evan-allan/report.html"
+    }
+  ],
+  "career_avg": {
+    "vpi": 1089.3,
+    "dmi": 14.9,
+    "er": 82.7
+  }
+}

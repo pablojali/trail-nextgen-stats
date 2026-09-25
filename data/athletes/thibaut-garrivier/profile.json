@@ -16,11 +16,24 @@
       "dmi": 12.7,
       "er": 81.9,
       "report": "/media/races/utmb-mont-blanc-2025-174k/charts/runners/thibaut-garrivier/report.html"
+    },
+    {
+      "race_slug": "wildstrubel-2026-70k",
+      "race_name": "Wildstrubel",
+      "year": 2026,
+      "distance_km": 70.56313446107387,
+      "position": 3,
+      "gender_rank": 3,
+      "finish_time": "7:10:52",
+      "vpi": 1193.6,
+      "dmi": 15.66,
+      "er": 84.0,
+      "report": "/media/races/wildstrubel-2026-70k/charts/runners/thibaut-garrivier/report.html"
     }
   ],
   "career_avg": {
-    "vpi": 965.6,
-    "dmi": 12.7,
-    "er": 81.9
+    "vpi": 1079.6,
+    "dmi": 14.2,
+    "er": 83.0
   }
 }

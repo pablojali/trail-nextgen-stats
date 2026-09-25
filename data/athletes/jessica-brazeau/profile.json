@@ -1,0 +1,27 @@
+{
+  "slug": "jessica-brazeau",
+  "name": "Jessica BRAZEAU",
+  "country": "US",
+  "gender": null,
+  "portrait": "/media/athletes/jessica-brazeau/images/portrait.jpg",
+  "races": [
+    {
+      "race_slug": "wildstrubel-2026-70k",
+      "race_name": "Wildstrubel",
+      "year": 2026,
+      "distance_km": 70.56313446107387,
+      "position": 42,
+      "gender_rank": 6,
+      "finish_time": "8:57:00",
+      "vpi": 953.6,
+      "dmi": 12.64,
+      "er": 83.4,
+      "report": "/media/races/wildstrubel-2026-70k/charts/runners/jessica-brazeau/report.html"
+    }
+  ],
+  "career_avg": {
+    "vpi": 953.6,
+    "dmi": 12.6,
+    "er": 83.4
+  }
+}

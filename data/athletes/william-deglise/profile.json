@@ -1,0 +1,27 @@
+{
+  "slug": "william-deglise",
+  "name": "William DÉGLISE",
+  "country": "CH",
+  "gender": null,
+  "portrait": "/media/athletes/william-deglise/images/portrait.jpg",
+  "races": [
+    {
+      "race_slug": "wildstrubel-2026-70k",
+      "race_name": "Wildstrubel",
+      "year": 2026,
+      "distance_km": 70.56313446107387,
+      "position": 8,
+      "gender_rank": 8,
+      "finish_time": "7:28:21",
+      "vpi": 1125.1,
+      "dmi": 15.35,
+      "er": 85.6,
+      "report": "/media/races/wildstrubel-2026-70k/charts/runners/william-deglise/report.html"
+    }
+  ],
+  "career_avg": {
+    "vpi": 1125.1,
+    "dmi": 15.4,
+    "er": 85.6
+  }
+}

@@ -1,7 +1,7 @@
 {
   "slug": "agathe-bes",
   "name": "Agathe BES",
-  "country": null,
+  "country": "FR",
   "portrait": "/media/athletes/agathe-bes/images/portrait.jpg",
   "races": [
     {
@@ -15,11 +15,24 @@
       "dmi": 12.82,
       "er": 79.0,
       "report": "/media/races/lavaredo-ultra-trail-80k/charts/runners/agathe-bes/report.html"
+    },
+    {
+      "race_slug": "wildstrubel-2026-70k",
+      "race_name": "Wildstrubel",
+      "year": 2026,
+      "distance_km": 70.56313446107387,
+      "position": 16,
+      "gender_rank": 1,
+      "finish_time": "8:07:10",
+      "vpi": 1033.2,
+      "dmi": 14.15,
+      "er": 89.5,
+      "report": "/media/races/wildstrubel-2026-70k/charts/runners/agathe-bes/report.html"
     }
   ],
   "career_avg": {
-    "vpi": 916.3,
-    "dmi": 12.8,
-    "er": 79.0
+    "vpi": 974.8,
+    "dmi": 13.5,
+    "er": 84.2
   }
 }

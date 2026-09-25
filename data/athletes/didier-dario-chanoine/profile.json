@@ -1,0 +1,27 @@
+{
+  "slug": "didier-dario-chanoine",
+  "name": "Didier Dario CHANOINE",
+  "country": "IT",
+  "gender": null,
+  "portrait": "/media/athletes/didier-dario-chanoine/images/portrait.jpg",
+  "races": [
+    {
+      "race_slug": "wildstrubel-2026-70k",
+      "race_name": "Wildstrubel",
+      "year": 2026,
+      "distance_km": 70.56313446107387,
+      "position": 6,
+      "gender_rank": 6,
+      "finish_time": "7:27:49",
+      "vpi": 1142.2,
+      "dmi": 15.14,
+      "er": 78.9,
+      "report": "/media/races/wildstrubel-2026-70k/charts/runners/didier-dario-chanoine/report.html"
+    }
+  ],
+  "career_avg": {
+    "vpi": 1142.2,
+    "dmi": 15.1,
+    "er": 78.9
+  }
+}

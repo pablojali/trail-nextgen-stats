@@ -1,0 +1,27 @@
+{
+  "slug": "karol-matyssek",
+  "name": "Karol MATYSSEK",
+  "country": "PL",
+  "gender": null,
+  "portrait": "/media/athletes/karol-matyssek/images/portrait.jpg",
+  "races": [
+    {
+      "race_slug": "wildstrubel-2026-70k",
+      "race_name": "Wildstrubel",
+      "year": 2026,
+      "distance_km": 70.56313446107387,
+      "position": 2,
+      "gender_rank": 2,
+      "finish_time": "7:09:54",
+      "vpi": 1188.7,
+      "dmi": 15.74,
+      "er": 86.2,
+      "report": "/media/races/wildstrubel-2026-70k/charts/runners/karol-matyssek/report.html"
+    }
+  ],
+  "career_avg": {
+    "vpi": 1188.7,
+    "dmi": 15.7,
+    "er": 86.2
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "dimitri-morel-jean",
+  "name": "Dimitri MOREL-JEAN",
+  "country": "FR",
+  "gender": null,
+  "portrait": "/media/athletes/dimitri-morel-jean/images/portrait.jpg",
+  "races": [
+    {
+      "race_slug": "wildstrubel-2026-70k",
+      "race_name": "Wildstrubel",
+      "year": 2026,
+      "distance_km": 70.56313446107387,
+      "position": 1,
+      "gender_rank": 1,
+      "finish_time": "7:08:38",
+      "vpi": 1182.5,
+      "dmi": 15.79,
+      "er": 84.8,
+      "report": "/media/races/wildstrubel-2026-70k/charts/runners/dimitri-morel-jean/report.html"
+    }
+  ],
+  "career_avg": {
+    "vpi": 1182.5,
+    "dmi": 15.8,
+    "er": 84.8
+  }
+}

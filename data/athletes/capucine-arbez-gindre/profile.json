@@ -1,0 +1,27 @@
+{
+  "slug": "capucine-arbez-gindre",
+  "name": "Capucine ARBEZ-GINDRE",
+  "country": "FR",
+  "gender": null,
+  "portrait": "/media/athletes/capucine-arbez-gindre/images/portrait.jpg",
+  "races": [
+    {
+      "race_slug": "wildstrubel-2026-70k",
+      "race_name": "Wildstrubel",
+      "year": 2026,
+      "distance_km": 70.56313446107387,
+      "position": 48,
+      "gender_rank": 8,
+      "finish_time": "9:05:39",
+      "vpi": 926.0,
+      "dmi": 12.59,
+      "er": 87.0,
+      "report": "/media/races/wildstrubel-2026-70k/charts/runners/capucine-arbez-gindre/report.html"
+    }
+  ],
+  "career_avg": {
+    "vpi": 926.0,
+    "dmi": 12.6,
+    "er": 87.0
+  }
+}

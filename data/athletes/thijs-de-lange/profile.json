@@ -17,11 +17,24 @@
       "dmi": 12.23,
       "er": 86.6,
       "report": "/media/races/trail-verbier-st-bernard-2026-77k/charts/runners/thijs-de-lange/report.html"
+    },
+    {
+      "race_slug": "wildstrubel-2026-70k",
+      "race_name": "Wildstrubel",
+      "year": 2026,
+      "distance_km": 70.56313446107387,
+      "position": 5,
+      "gender_rank": 5,
+      "finish_time": "7:26:14",
+      "vpi": 1137.0,
+      "dmi": 15.32,
+      "er": 86.0,
+      "report": "/media/races/wildstrubel-2026-70k/charts/runners/thijs-de-lange/report.html"
     }
   ],
   "career_avg": {
-    "vpi": 987.7,
-    "dmi": 12.2,
-    "er": 86.6
+    "vpi": 1062.4,
+    "dmi": 13.8,
+    "er": 86.3
   }
 }

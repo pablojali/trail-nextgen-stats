@@ -1,0 +1,27 @@
+{
+  "slug": "mirjam-niederberger",
+  "name": "Mirjam NIEDERBERGER",
+  "country": "CH",
+  "gender": null,
+  "portrait": "/media/athletes/mirjam-niederberger/images/portrait.jpg",
+  "races": [
+    {
+      "race_slug": "wildstrubel-2026-70k",
+      "race_name": "Wildstrubel",
+      "year": 2026,
+      "distance_km": 70.56313446107387,
+      "position": 35,
+      "gender_rank": 5,
+      "finish_time": "8:41:40",
+      "vpi": 974.9,
+      "dmi": 13.19,
+      "er": 81.8,
+      "report": "/media/races/wildstrubel-2026-70k/charts/runners/mirjam-niederberger/report.html"
+    }
+  ],
+  "career_avg": {
+    "vpi": 974.9,
+    "dmi": 13.2,
+    "er": 81.8
+  }
+}

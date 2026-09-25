@@ -1,0 +1,27 @@
+{
+  "slug": "elizabeth-ungermanova",
+  "name": "Elizabeth UNGERMANOVA",
+  "country": "CZ",
+  "gender": null,
+  "portrait": null,
+  "races": [
+    {
+      "race_slug": "wildstrubel-2026-70k",
+      "race_name": "Wildstrubel",
+      "year": 2026,
+      "distance_km": 70.56313446107387,
+      "position": 46,
+      "gender_rank": 7,
+      "finish_time": "9:00:36",
+      "vpi": 936.1,
+      "dmi": 12.67,
+      "er": 76.5,
+      "report": "/media/races/wildstrubel-2026-70k/charts/runners/elizabeth-ungermanova/report.html"
+    }
+  ],
+  "career_avg": {
+    "vpi": 936.1,
+    "dmi": 12.7,
+    "er": 76.5
+  }
+}

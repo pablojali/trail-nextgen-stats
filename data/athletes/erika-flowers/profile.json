@@ -1,0 +1,27 @@
+{
+  "slug": "erika-flowers",
+  "name": "Erika FLOWERS",
+  "country": "US",
+  "gender": null,
+  "portrait": null,
+  "races": [
+    {
+      "race_slug": "wildstrubel-2026-70k",
+      "race_name": "Wildstrubel",
+      "year": 2026,
+      "distance_km": 70.56313446107387,
+      "position": 58,
+      "gender_rank": 9,
+      "finish_time": "9:24:03",
+      "vpi": 905.5,
+      "dmi": 12.07,
+      "er": 80.8,
+      "report": "/media/races/wildstrubel-2026-70k/charts/runners/erika-flowers/report.html"
+    }
+  ],
+  "career_avg": {
+    "vpi": 905.5,
+    "dmi": 12.1,
+    "er": 80.8
+  }
+}

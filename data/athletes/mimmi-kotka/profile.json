@@ -1,0 +1,27 @@
+{
+  "slug": "mimmi-kotka",
+  "name": "Mimmi KOTKA",
+  "country": "SE",
+  "gender": null,
+  "portrait": "/media/athletes/mimmi-kotka/images/portrait.jpg",
+  "races": [
+    {
+      "race_slug": "wildstrubel-2026-70k",
+      "race_name": "Wildstrubel",
+      "year": 2026,
+      "distance_km": 70.56313446107387,
+      "position": 59,
+      "gender_rank": 10,
+      "finish_time": "9:24:37",
+      "vpi": 898.1,
+      "dmi": 12.17,
+      "er": 78.9,
+      "report": "/media/races/wildstrubel-2026-70k/charts/runners/mimmi-kotka/report.html"
+    }
+  ],
+  "career_avg": {
+    "vpi": 898.1,
+    "dmi": 12.2,
+    "er": 78.9
+  }
+}

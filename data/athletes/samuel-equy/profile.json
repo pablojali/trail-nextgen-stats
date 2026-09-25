@@ -1,0 +1,27 @@
+{
+  "slug": "samuel-equy",
+  "name": "Samuel EQUY",
+  "country": "FR",
+  "gender": null,
+  "portrait": null,
+  "races": [
+    {
+      "race_slug": "wildstrubel-2026-70k",
+      "race_name": "Wildstrubel",
+      "year": 2026,
+      "distance_km": 70.56313446107387,
+      "position": 10,
+      "gender_rank": 10,
+      "finish_time": "7:42:51",
+      "vpi": 1082.3,
+      "dmi": 14.94,
+      "er": 81.5,
+      "report": "/media/races/wildstrubel-2026-70k/charts/runners/samuel-equy/report.html"
+    }
+  ],
+  "career_avg": {
+    "vpi": 1082.3,
+    "dmi": 14.9,
+    "er": 81.5
+  }
+}

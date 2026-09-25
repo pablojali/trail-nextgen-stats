@@ -16,11 +16,24 @@
       "dmi": 12.93,
       "er": 80.5,
       "report": "/media/races/marathon-du-mont-blanc-2026-42k/charts/runners/camille-poquet/report.html"
+    },
+    {
+      "race_slug": "wildstrubel-2026-70k",
+      "race_name": "Wildstrubel",
+      "year": 2026,
+      "distance_km": 70.56313446107387,
+      "position": 34,
+      "gender_rank": 4,
+      "finish_time": "8:40:44",
+      "vpi": 968.9,
+      "dmi": 13.2,
+      "er": 82.4,
+      "report": "/media/races/wildstrubel-2026-70k/charts/runners/camille-poquet/report.html"
     }
   ],
   "career_avg": {
-    "vpi": 1051.9,
-    "dmi": 12.9,
-    "er": 80.5
+    "vpi": 1010.4,
+    "dmi": 13.1,
+    "er": 81.4
   }
 }
